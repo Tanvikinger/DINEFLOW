@@ -1,0 +1,12 @@
+{
+  "name": "dineflow",
+  "version": "1.0.0",
+  "description": "A full-stack web application for managing restaurant operations including orders, inventory, menu, and staff management. Built with React.js, Node.js, Express.js, and MongoDB.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
